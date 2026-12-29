@@ -8,18 +8,60 @@
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
+<link rel="alternate" hreflang="zh-Hans" href="https://nativeshellcloud.github.io/petal-site/zh/databases/nebulagraph/">
 <link rel="alternate" hreflang="zh-CN" href="https://nativeshellcloud.github.io/petal-site/zh/databases/nebulagraph/">
+<link rel="alternate" hreflang="x-default" href="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Petal">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:title" content="Petal for NebulaGraph, a desktop graph explorer">
 <meta property="og:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../../favicon.png">
-<link rel="stylesheet" href="../../styles.css?v=2">
+<meta name="twitter:title" content="Petal for NebulaGraph, a desktop graph explorer">
+<meta name="twitter:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
+<meta name="twitter:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../../assets/petal.png">
+<link rel="preload" href="../../assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../styles.css?v=3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Petal",
+      "item": "https://nativeshellcloud.github.io/petal-site/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Databases",
+      "item": "https://nativeshellcloud.github.io/petal-site/databases/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "NebulaGraph",
+      "item": "https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="hero page">
-  <nav class="bar">
+  <nav class="bar" aria-label="Primary">
     <a class="brand" href="../../"><img src="../../assets/petal.png" width="256" height="256" alt="">Petal</a>
     <a href="../../databases/">Databases</a>
     <a href="https://github.com/NativeShellCloud/petal#readme">Guide</a>
@@ -29,7 +71,7 @@
   <div class="title"><img src="../../assets/logos/nebula.svg" width="64" height="64" alt=""><h1>Petal for NebulaGraph</h1></div>
   <p>Explore a space by its tags and edge types, expand a vertex with a double-click, and run nGQL in the notebook.</p>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <section class="reads">
     <h2>What you need</h2>
     <ul>
@@ -48,7 +90,7 @@
       <div><dt>Space</dt><dd>The graph space to explore. If you leave it empty or get it wrong, the error lists the spaces that exist.</dd></div>
       <div><dt>User and password</dt><dd>A NebulaGraph user. Petal keeps the password only while it runs.</dd></div>
     </dl>
-    <figure><img src="../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" alt="Petal's NebulaGraph connection form, with fields for the gateway, graphd, space, user and password"></figure>
+    <figure><img src="../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal's NebulaGraph connection form, with fields for the gateway, graphd, space, user and password"></figure>
   </section>
   <section class="reads">
     <h2>Good to know</h2>
@@ -65,7 +107,7 @@
   </section>
 </main>
 <footer>
-  <p>Database names and marks belong to their owners.</p>
+  <p>Database names and marks belong to their owners. Part of <a href="https://nativeshell.cloud/">NativeShell Cloud</a>.</p>
 </footer>
 </body>
 </html>

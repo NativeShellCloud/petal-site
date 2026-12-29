@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petal 支持的图数据库</title>
-<meta name="description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta name="description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点、ArcadeDB、FalkorDB 和 HawDB。">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/zh/databases/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Petal 支持的图数据库">
-<meta property="og:description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta property="og:description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点、ArcadeDB、FalkorDB 和 HawDB。">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/zh/databases/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Petal 支持的图数据库">
-<meta name="twitter:description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta name="twitter:description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点、ArcadeDB、FalkorDB 和 HawDB。">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
 <link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64">
@@ -63,32 +63,27 @@
     <a href="../../databases/" lang="en" hreflang="en">English</a>
   </nav>
   <div class="title"><h1>Petal 能打开的数据库</h1></div>
-  <p>Petal 0.2.0 可以连接以下数据库。点开可查看所需条件。</p>
+  <p>Petal 0.3.0 可以连接以下数据库。点开可查看所需条件。</p>
 </header>
 <main id="main" tabindex="-1">
   <section class="works">
-    <h2 class="sr-only">Petal 0.2.0 已支持</h2>
+    <h2 class="sr-only">Petal 0.3.0 已支持</h2>
     <ul class="tiles">
       <li><a href="nebulagraph/"><img src="../../assets/logos/nebula.svg" width="40" height="40" loading="lazy" decoding="async" alt=""><b>NebulaGraph</b><span>3.5 及以上版本，使用 nGQL</span></a></li>
       <li><a href="tigergraph/"><img src="../../assets/logos/tigergraph.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>TigerGraph</b><span>3.9 及以上版本和 TigerGraph Cloud，使用 openCypher 和 GSQL</span></a></li>
       <li><a href="hawdb/"><img src="../../assets/logos/hawdb.svg" width="40" height="40" loading="lazy" decoding="async" alt=""><b>HawDB</b><span>本机文件夹中的数据库，使用 Cypher</span></a></li>
       <li><a href="https://github.com/NativeShellCloud/petal#neo4j"><img src="../../assets/logos/neo4j.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Neo4j</b><span>5 及以上版本，包括 Aura，使用 Cypher</span></a></li>
       <li><a href="https://github.com/NativeShellCloud/petal#memgraph"><img src="../../assets/logos/memgraph.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Memgraph</b><span>使用 Cypher，仅桌面版</span></a></li>
-      <li><a href="https://github.com/NativeShellCloud/petal#amazon-neptune"><img src="../../assets/logos/neptune.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Amazon Neptune</b><span>Neptune Database，使用 openCypher</span></a></li>
+      <li><a href="https://github.com/NativeShellCloud/petal#amazon-neptune"><img src="../../assets/logos/neptune.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Amazon Neptune</b><span>Neptune Database 和 Neptune Analytics，使用 openCypher</span></a></li>
       <li><a href="https://github.com/NativeShellCloud/petal#puppygraph"><img src="../../assets/logos/puppygraph.svg" width="40" height="40" loading="lazy" decoding="async" alt=""><b>PuppyGraph</b><span>使用 openCypher，仅桌面版</span></a></li>
       <li><a href="https://github.com/NativeShellCloud/petal#gremlin-servers"><img src="../../assets/logos/gremlin.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Gremlin 服务器</b><span>TinkerPop、JanusGraph、HugeGraph 等支持 Gremlin 的数据库</span></a></li>
-    </ul>
-  </section>
-  <section>
-    <h2>下一版将支持</h2>
-    <ul class="tiles">
       <li><a href="https://github.com/NativeShellCloud/petal#sparql"><img src="../../assets/logos/sparql.svg" width="40" height="40" loading="lazy" decoding="async" alt=""><b>SPARQL 端点</b><span>提供 SPARQL 1.1 查询端点的 RDF 数据库</span></a></li>
-      <li><a href="https://github.com/NativeShellCloud/petal#amazon-neptune"><img src="../../assets/logos/neptune.png" width="40" height="40" loading="lazy" decoding="async" alt=""><b>Amazon Neptune Analytics</b><span>使用 openCypher</span></a></li>
     </ul>
+    <p>Petal 0.3.0 也支持连接 ArcadeDB 和 FalkorDB，详见<a href="https://github.com/NativeShellCloud/petal#readme">使用说明</a>。</p>
   </section>
 </main>
 <footer>
-  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">NativeShell Cloud</a>。</p>
+  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">Native Shell Cloud</a>。</p>
 </footer>
 </body>
 </html>

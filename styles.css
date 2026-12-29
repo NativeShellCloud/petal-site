@@ -98,6 +98,7 @@ main > .works { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
 .works p { color: var(--soft); }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.9rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.tiles + p { margin-top: 1.5rem; }
 .tiles a { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0.15rem 1rem; align-items: start; align-content: start; grid-template-rows: auto 1fr; height: 100%; padding: 1.1rem; border: 1px solid var(--line); border-radius: 10px; color: var(--soft); font-size: 1rem; line-height: 1.45; text-decoration: none; }
 .tiles img { grid-row: span 2; width: 2.5rem; height: 2.5rem; object-fit: contain; }
 .tiles b { color: var(--ink); font-size: 1.125rem; font-weight: 600; }

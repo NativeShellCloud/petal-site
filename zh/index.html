@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petal：图数据库 IDE</title>
-<meta name="description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta name="description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点和 HawDB。">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/zh/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Petal：图数据库 IDE">
-<meta property="og:description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta property="og:description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点和 HawDB。">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/zh/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Petal：图数据库 IDE">
-<meta name="twitter:description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta name="twitter:description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点和 HawDB。">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
 <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
@@ -36,13 +36,13 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Petal",
-  "description": "Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。",
+  "description": "Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器、SPARQL 端点和 HawDB。",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "macOS, Windows, Linux",
-  "softwareVersion": "0.2.0",
+  "softwareVersion": "0.3.0",
   "inLanguage": "zh-CN",
   "url": "https://nativeshellcloud.github.io/petal-site/zh/",
-  "downloadUrl": "https://github.com/NativeShellCloud/petal/releases/tag/v0.2.0",
+  "downloadUrl": "https://github.com/NativeShellCloud/petal/releases/tag/v0.3.0",
   "image": "https://nativeshellcloud.github.io/petal-site/assets/shots/og.png",
   "offers": {
     "@type": "Offer",
@@ -51,7 +51,7 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "NativeShell Cloud",
+    "name": "Native Shell Cloud",
     "url": "https://nativeshell.cloud/"
   }
 }
@@ -73,7 +73,7 @@
       <p>Petal 是图数据库的桌面应用。用短语搜索，双击节点带出邻居，需要时再写查询语句。</p>
       <div class="get">
         <a class="button" href="#download" data-download="下载 {os} 版">下载 Petal</a>
-        <small data-download-note>0.2.0 版，支持 macOS、Windows 和 Linux。</small>
+        <small data-download-note>0.3.0 版，支持 macOS、Windows 和 Linux。</small>
       </div>
     </div>
     <figure><img src="../assets/shots/explore.webp" width="2640" height="1680" fetchpriority="high" decoding="async" alt="在 Petal 中搜索 Person WORKS_AT Company 的结果：人物与所在公司相连"></figure>
@@ -92,7 +92,7 @@
       <li><a href="https://github.com/NativeShellCloud/petal#gremlin-servers"><img src="../assets/logos/gremlin.png" width="26" height="26" loading="lazy" decoding="async" alt="">Gremlin 服务器</a></li>
       <li><a href="databases/hawdb/"><img src="../assets/logos/hawdb.svg" width="26" height="26" loading="lazy" decoding="async" alt="">HawDB</a></li>
     </ul>
-    <p>以上数据库用 Petal 0.2.0 都能连接。HawDB 直接在本机运行，不用搭服务器。SPARQL 端点将随下一版支持。Petal 不会保存你的密码。</p>
+    <p>以上数据库用 Petal 0.3.0 都能连接，同时支持 SPARQL 端点、ArcadeDB、FalkorDB 和 Amazon Neptune Analytics。HawDB 直接在本机运行，不用搭服务器。Petal 不会保存你的密码。</p>
   </section>
   <section>
     <h2>不写查询也能搜索</h2>
@@ -115,7 +115,7 @@
   <section class="scene flip">
     <div>
       <h2>看清数据的结构</h2>
-      <p>Schema 工作区画出所有标签、标签之间的关系和各自的数量。选中一项即可打开对应的数据。此功能将随 0.2.0 之后的下一版发布。</p>
+      <p>Schema 工作区画出所有标签、标签之间的关系和各自的数量。选中一项即可打开对应的数据。</p>
     </div>
     <figure><img src="../assets/shots/schema.webp" width="2640" height="1680" alt="Schema 工作区，以图的形式显示标签之间的关系" loading="lazy" decoding="async"></figure>
   </section>
@@ -129,25 +129,25 @@
     <p>Petal 会显示这条命令，并填好你的 token。</p>
   </section>
   <section id="download">
-    <h2>下载 Petal 0.2.0</h2>
+    <h2>下载 Petal 0.3.0</h2>
     <dl class="downloads">
       <div><dt>macOS</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/Petal-0.2.0-macos-arm64.dmg" data-os="macos" data-note="0.2.0 版，适用于 Apple 芯片的 Mac。">Apple 芯片</a></dd>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/Petal-0.2.0-macos-x86_64.dmg">Intel 芯片</a></dd></div>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-arm64.dmg" data-os="macos" data-note="0.3.0 版，适用于 Apple 芯片的 Mac。">Apple 芯片</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-x86_64.dmg">Intel 芯片</a></dd></div>
       <div><dt>Windows</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/Petal-0.2.0-windows-x86_64-setup.exe" data-os="windows" data-note="0.2.0 版，适用于 Windows x86-64。">x86-64 安装程序</a></dd>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/Petal-0.2.0-windows-arm64-setup.exe">ARM64 安装程序</a></dd></div>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-x86_64-setup.exe" data-os="windows" data-note="0.3.0 版，适用于 Windows x86-64。">x86-64 安装程序</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-arm64-setup.exe">ARM64 安装程序</a></dd></div>
       <div><dt>Linux</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/petal_0.2.0_amd64.deb" data-os="linux" data-note="0.2.0 版，适用于 Ubuntu 24.04 和 Debian（x86-64）。">x86-64 .deb</a></dd>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.2.0/petal_0.2.0_arm64.deb">ARM64 .deb</a></dd></div>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_amd64.deb" data-os="linux" data-note="0.3.0 版，适用于 Ubuntu 24.04 和 Debian（x86-64）。">x86-64 .deb</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_arm64.deb">ARM64 .deb</a></dd></div>
     </dl>
     <p class="note">macOS 版没有经过 Apple 公证。如果首次打开时被拦截，请在“系统设置”的“隐私与安全性”中允许打开。</p>
-    <p class="note">Linux 安装包基于 Ubuntu 24.04 构建。便携版和校验文件在<a href="https://github.com/NativeShellCloud/petal/releases/tag/v0.2.0">发布页</a>。</p>
+    <p class="note">Linux 安装包基于 Ubuntu 24.04 构建。便携版和校验文件在<a href="https://github.com/NativeShellCloud/petal/releases/tag/v0.3.0">发布页</a>。</p>
   </section>
 </main>
 <footer>
   <p>截图为 Petal 开发版，使用自带的演示图。</p>
-  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">NativeShell Cloud</a>。</p>
+  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">Native Shell Cloud</a>。</p>
 </footer>
 <script src="../site.js?v=2" defer></script>
 </body>

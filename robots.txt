@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nativeshellcloud.github.io/petal-site/sitemap.xml
+Sitemap: https://nativeshellcloud.github.io/petal/sitemap.xml

@@ -1,7 +1,7 @@
 # petal-site
 
 The website of [Petal](https://github.com/NativeShellCloud/petal), published with GitHub Pages from the root of `main` at
-<https://nativeshellcloud.github.io/petal-site/>. Plain HTML and CSS, with no build step.
+<https://nativeshellcloud.github.io/petal/>. Plain HTML and CSS, with no build step.
 
 - `index.html` is the English page and `zh/index.html` the Chinese one. Change both together.
 - `assets/shots/` holds the screenshots, taken on Petal's built-in demo graph at 1320 × 840 points.

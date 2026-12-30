@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal 打开 HawDB：嵌入式图数据库</title>
-<meta name="description" content="用 Petal 打开本机文件夹中的 HawDB 图数据库并进行探索，不用运行服务器。">
+<title>用 Petal 探索 HawDB — 嵌入式图数据库</title>
+<meta name="description" content="在 macOS、Windows 或 Linux 上用 Petal 打开本地 HawDB 图数据库文件夹：支持短语搜索、Cypher 查询，无需运行服务器，可离线使用。">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/zh/databases/hawdb/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/hawdb/">
@@ -15,18 +15,18 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="Petal 打开 HawDB：嵌入式图数据库">
-<meta property="og:description" content="用 Petal 打开本机文件夹中的 HawDB 图数据库并进行探索，不用运行服务器。">
+<meta property="og:title" content="用 Petal 探索 HawDB — 嵌入式图数据库">
+<meta property="og:description" content="在 macOS、Windows 或 Linux 上用 Petal 打开本地 HawDB 图数据库文件夹：支持短语搜索、Cypher 查询，无需运行服务器，可离线使用。">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
+<meta property="og:image:alt" content="Petal 桌面图数据库 IDE 的演示图界面">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/zh/databases/hawdb/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal 打开 HawDB：嵌入式图数据库">
-<meta name="twitter:description" content="用 Petal 打开本机文件夹中的 HawDB 图数据库并进行探索，不用运行服务器。">
+<meta name="twitter:title" content="用 Petal 探索 HawDB — 嵌入式图数据库">
+<meta name="twitter:description" content="在 macOS、Windows 或 Linux 上用 Petal 打开本地 HawDB 图数据库文件夹：支持短语搜索、Cypher 查询，无需运行服务器，可离线使用。">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
-<meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
+<meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 的演示图界面">
 <link rel="icon" href="../../../favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="../../../assets/petal.png">
 <link rel="preload" href="../../../assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,42 +69,42 @@
     <a href="../../../databases/hawdb/" lang="en" hreflang="en">English</a>
   </nav>
   <div class="title"><img src="../../../assets/logos/hawdb.svg" width="64" height="64" alt=""><h1>用 Petal 探索 HawDB</h1></div>
-  <p>直接打开本机文件夹里的图数据库。不用运行服务器，首次下载后可以离线使用。</p>
+  <p>直接打开本地文件夹中的图数据库。无需运行服务器，首次下载后即可离线使用。</p>
 </header>
 <main id="main" tabindex="-1">
   <section class="reads">
     <h2>准备工作</h2>
     <ul>
       <li>macOS、Windows 或 Linux 版 Petal。网页版不支持 HawDB。</li>
-      <li>一次性下载。首次使用时 Petal 会提示下载 HawDB（代码约 36 MB），校验通过后才会保留。</li>
+      <li>一次性下载（约 36 MB）。首次使用时 Petal 会提示下载 HawDB，文件校验通过后才会保存。</li>
     </ul>
   </section>
   <section class="reads">
     <div>
       <h2>连接</h2>
-      <p>点右上角的数据库按钮打开连接管理器，选择 HawDB，填写以下字段。<b>Test</b> 可以先测试连接，不影响当前打开的图。</p>
+      <p>点击右上角的数据库按钮打开连接管理器，选择 HawDB 并填写以下字段。点击 <b>Test</b> 可在不离开当前图的情况下验证连接。</p>
     </div>
     <dl>
-      <div><dt>Folder</dt><dd>数据库所在的文件夹。如果里面没有数据库，HawDB 会新建一个。留空则使用内存数据库，关闭后数据就会消失。</dd></div>
-      <div><dt>Load the demo graph</dt><dd>把 Petal 的演示图写入新建的空数据库，方便立即试用。</dd></div>
+      <div><dt>Folder</dt><dd>数据库所在文件夹的路径。若目录中尚无数据库，HawDB 会自动新建。留空则使用内存数据库，关闭后数据不会保留。</dd></div>
+      <div><dt>Load the demo graph</dt><dd>将 Petal 演示图写入新建的空数据库，方便立即开始探索。</dd></div>
     </dl>
   </section>
   <section class="reads">
-    <h2>常见情况</h2>
+    <h2>注意事项</h2>
     <dl>
-      <div><dt>文件夹正在使用</dt><dd>同一时间只有一个进程能打开数据库文件夹，请先关闭另一个程序。</dd></div>
+      <div><dt>打开正在使用的文件夹</dt><dd>同一时间只能有一个进程打开同一个数据库文件夹，请先关闭占用它的程序。</dd></div>
       <div><dt>带空格或符号的名称</dt><dd>Petal 只能查询由字母、数字和下划线组成的标签和关系类型。</dd></div>
-      <div><dt>在大型数据库中搜索</dt><dd>HawDB 不能按任意属性过滤，所以搜索字词时，Petal 最多读取 20,000 个候选节点再自行筛选，超出的部分搜不到。</dd></div>
+      <div><dt>在大型数据库中搜索</dt><dd>HawDB 不支持按任意属性过滤，因此文本搜索时 Petal 最多读取 20,000 个候选节点并在本地筛选，超出上限的匹配结果不会返回。</dd></div>
     </dl>
   </section>
   <section class="next">
     <a class="button" href="../../../zh/#download">下载 Petal</a>
     <a href="../../../zh/databases/">全部数据库</a>
-    <a href="https://github.com/NativeShellCloud/petal#hawdb">使用说明中的完整介绍（英文）</a>
+    <a href="https://github.com/NativeShellCloud/petal#hawdb">查看完整说明（英文）</a>
   </section>
 </main>
 <footer>
-  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">Native Shell Cloud</a>。</p>
+  <p>各数据库名称与标志归各自所有者所有。<a href="https://nativeshell.cloud/">Native Shell Cloud</a> 旗下项目。</p>
 </footer>
 </body>
 </html>

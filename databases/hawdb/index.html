@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal for HawDB, an embedded graph database</title>
-<meta name="description" content="Open a HawDB graph database from a folder on your computer and explore it in Petal, with no server to run.">
+<title>Petal for HawDB — Embedded Graph Database</title>
+<meta name="description" content="Open a local HawDB graph database folder in Petal on macOS, Windows, or Linux. Search with phrases, run Cypher queries, and work offline with no server.">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/databases/hawdb/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/hawdb/">
@@ -15,16 +15,16 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="Petal for HawDB, an embedded graph database">
-<meta property="og:description" content="Open a HawDB graph database from a folder on your computer and explore it in Petal, with no server to run.">
+<meta property="og:title" content="Petal for HawDB — Embedded Graph Database">
+<meta property="og:description" content="Open a local HawDB graph database folder in Petal on macOS, Windows, or Linux. Search with phrases, run Cypher queries, and work offline with no server.">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/databases/hawdb/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal for HawDB, an embedded graph database">
-<meta name="twitter:description" content="Open a HawDB graph database from a folder on your computer and explore it in Petal, with no server to run.">
+<meta name="twitter:title" content="Petal for HawDB — Embedded Graph Database">
+<meta name="twitter:description" content="Open a local HawDB graph database folder in Petal on macOS, Windows, or Linux. Search with phrases, run Cypher queries, and work offline with no server.">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64">
@@ -69,32 +69,32 @@
     <a href="../../zh/databases/hawdb/" lang="zh-CN" hreflang="zh-CN">中文</a>
   </nav>
   <div class="title"><img src="../../assets/logos/hawdb.svg" width="64" height="64" alt=""><h1>Petal for HawDB</h1></div>
-  <p>Open a graph database from a folder on your computer. There is no server to run, and it works offline after the first download.</p>
+  <p>Open a graph database directly from a local folder. There is no server to run, and it works offline after the initial download.</p>
 </header>
 <main id="main" tabindex="-1">
   <section class="reads">
     <h2>What you need</h2>
     <ul>
-      <li>Petal on macOS, Windows or Linux. HawDB isn't available in the web build.</li>
-      <li>A one-time download. Petal offers HawDB the first time you use it, about 36 MB of code, and checks the file before keeping it.</li>
+      <li>Petal on macOS, Windows, or Linux. HawDB is not available in the web build.</li>
+      <li>A one-time download (about 36 MB). Petal prompts to download HawDB on first use and verifies the file before saving it.</li>
     </ul>
   </section>
   <section class="reads">
     <div>
       <h2>Connect</h2>
-      <p>Open the connection manager with the database button at the top right, choose HawDB and fill in these fields. <b>Test</b> checks them without leaving the graph you have open.</p>
+      <p>Open the connection manager from the database button in the top right, choose HawDB, and fill in the fields below. <b>Test</b> validates the connection without leaving your current graph.</p>
     </div>
     <dl>
-      <div><dt>Folder</dt><dd>The folder that holds the database. HawDB creates a database there if there isn't one. Leave it empty for a database in memory, which is gone when you close it.</dd></div>
-      <div><dt>Load the demo graph</dt><dd>Fills a new, empty database with Petal's demo graph, so you have something to explore.</dd></div>
+      <div><dt>Folder</dt><dd>Path to the database folder. HawDB creates a new database there if none exists. Leave empty for an in-memory database, which is discarded when closed.</dd></div>
+      <div><dt>Load the demo graph</dt><dd>Populates a new, empty database with Petal's demo graph so you can explore right away.</dd></div>
     </dl>
   </section>
   <section class="reads">
     <h2>Good to know</h2>
     <dl>
-      <div><dt>Opening a folder that is in use</dt><dd>Only one process can open a database folder at a time. Close the other program first.</dd></div>
-      <div><dt>Names with spaces or symbols</dt><dd>Petal can query labels and relationship types made of letters, digits and underscores.</dd></div>
-      <div><dt>Searching a large database</dt><dd>HawDB can't filter by any property, so for a word search Petal reads up to 20,000 candidates and filters them itself. Matches beyond those are missed.</dd></div>
+      <div><dt>Opening a folder that is in use</dt><dd>Only one process can open a HawDB folder at a time. Close the other process first.</dd></div>
+      <div><dt>Names with spaces or symbols</dt><dd>Petal only queries labels and relationship types made of letters, digits, and underscores.</dd></div>
+      <div><dt>Searching a large database</dt><dd>HawDB cannot filter across arbitrary properties, so for text searches Petal reads up to 20,000 candidate nodes and filters them locally. Matches beyond that limit are not returned.</dd></div>
     </dl>
   </section>
   <section class="next">
@@ -104,7 +104,7 @@
   </section>
 </main>
 <footer>
-  <p>Database names and marks belong to their owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
+  <p>Database names and logos belong to their respective owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
 </footer>
 </body>
 </html>

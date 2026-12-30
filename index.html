@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal, a graph database IDE</title>
-<meta name="description" content="Petal is a desktop app for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers, SPARQL endpoints and HawDB.">
+<title>Petal — Graph Database IDE</title>
+<meta name="description" content="Desktop IDE for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin, SPARQL, and HawDB.">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/">
@@ -15,16 +15,16 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="Petal, a graph database IDE">
-<meta property="og:description" content="Petal is a desktop app for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers, SPARQL endpoints and HawDB.">
+<meta property="og:title" content="Petal — Graph Database IDE">
+<meta property="og:description" content="Desktop IDE for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin, SPARQL, and HawDB.">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal, a graph database IDE">
-<meta name="twitter:description" content="Petal is a desktop app for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers, SPARQL endpoints and HawDB.">
+<meta name="twitter:title" content="Petal — Graph Database IDE">
+<meta name="twitter:description" content="Desktop IDE for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin, SPARQL, and HawDB.">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
@@ -36,7 +36,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Petal",
-  "description": "Petal is a desktop app for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers, SPARQL endpoints and HawDB.",
+  "description": "Desktop IDE for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin, SPARQL, and HawDB.",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "macOS, Windows, Linux",
   "softwareVersion": "0.3.0",
@@ -69,14 +69,14 @@
   </nav>
   <div class="opening">
     <div>
-      <h1>Explore your graph, one connection at a time.</h1>
-      <p>Petal is a desktop app for graph databases. Search with a phrase, bring in neighbors with a double-click, and write queries when you want them.</p>
+      <h1>Explore your graph, one connection at a time</h1>
+      <p>Petal is a desktop IDE for graph databases. Search with a phrase, expand neighbors with a double-click, and write queries when you need them.</p>
       <div class="get">
         <a class="button" href="#download" data-download="Download for {os}">Download Petal</a>
-        <small data-download-note>Version 0.3.0 for macOS, Windows and Linux.</small>
+        <small data-download-note>v0.3.0 for macOS, Windows, and Linux.</small>
       </div>
     </div>
-    <figure><img src="assets/shots/explore.webp" width="2640" height="1680" fetchpriority="high" decoding="async" alt="Petal&#x27;s scene after searching for Person WORKS_AT Company: people linked to the companies they work at"></figure>
+    <figure><img src="assets/shots/explore.webp" width="2640" height="1680" fetchpriority="high" decoding="async" alt="Petal scene showing Person WORKS_AT Company search results: people linked to the companies they work at"></figure>
   </div>
 </header>
 <main id="main" tabindex="-1">
@@ -92,36 +92,36 @@
       <li><a href="https://github.com/NativeShellCloud/petal#gremlin-servers"><img src="assets/logos/gremlin.png" width="26" height="26" loading="lazy" decoding="async" alt="">Gremlin servers</a></li>
       <li><a href="databases/hawdb/"><img src="assets/logos/hawdb.svg" width="26" height="26" loading="lazy" decoding="async" alt="">HawDB</a></li>
     </ul>
-    <p>You can connect to all of these with Petal 0.3.0, as well as SPARQL endpoints, ArcadeDB, FalkorDB and Amazon Neptune Analytics. HawDB runs on your own computer, with no server to set up. Petal never saves your passwords.</p>
+    <p>Petal v0.3.0 connects to all of these, plus SPARQL endpoints, ArcadeDB, FalkorDB, and Amazon Neptune Analytics. HawDB runs locally with no server to set up. Petal never saves your passwords.</p>
   </section>
   <section>
     <h2>Search without writing a query</h2>
-    <p>As you type, Petal suggests readings of the phrase from your database's own labels and relationship types. It uses no language model, and the same phrases work on every database.</p>
+    <p>As you type, Petal suggests interpretations of your phrase from your database's labels and relationship types. It uses no language model, and the same phrases work across every database.</p>
     <dl class="phrases">
       <div><dt class="phrase"><b class="person">Person</b></dt><dd>every person</dd></div>
       <div><dt class="phrase"><b class="person">Person</b> <span>Inês</span></dt><dd>people with a property containing “Inês”</dd></div>
-      <div><dt class="phrase"><b class="person">Person</b> <i>WORKS_AT</i> <b class="company">Company</b></dt><dd>people, and the companies they work at</dd></div>
-      <div><dt class="phrase"><b class="project">Project</b> <i>DEPENDS_ON</i> <b class="any">?</b></dt><dd>projects, and what they depend on</dd></div>
-      <div><dt class="phrase"><span>“Sparrow DB”</span></dt><dd>any node with a property containing the words</dd></div>
+      <div><dt class="phrase"><b class="person">Person</b> <i>WORKS_AT</i> <b class="company">Company</b></dt><dd>people and the companies they work at</dd></div>
+      <div><dt class="phrase"><b class="project">Project</b> <i>DEPENDS_ON</i> <b class="any">?</b></dt><dd>projects and what they depend on</dd></div>
+      <div><dt class="phrase"><span>“Sparrow DB”</span></dt><dd>any node with a property containing that phrase</dd></div>
     </dl>
   </section>
   <section class="scene">
     <div>
       <h2>Keep each query with its result</h2>
-      <p>The notebook runs your database's own language, and phrases too. See each result as a graph, a table or raw JSON, then add it to the scene.</p>
+      <p>The notebook runs your database's native query language alongside search phrases. Inspect each result as a graph, table, or raw JSON, then add it to the scene.</p>
     </div>
-    <figure><img src="assets/shots/notebook.webp" width="2640" height="1680" alt="The Petal notebook with a query and its result" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/shots/notebook.webp" width="2640" height="1680" alt="Petal notebook showing a query and its result" loading="lazy" decoding="async"></figure>
   </section>
   <section class="scene flip">
     <div>
       <h2>See how the data fits together</h2>
-      <p>The Schema workspace maps your labels, the relationships between them and how many there are. Select one to open its data.</p>
+      <p>The Schema workspace maps your labels, the relationships between them, and their counts. Select any item to open its data.</p>
     </div>
-    <figure><img src="assets/shots/schema.webp" width="2640" height="1680" alt="The Schema workspace showing labels as a graph of their relationships" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/shots/schema.webp" width="2640" height="1680" alt="Schema workspace displaying labels as a graph of their relationships" loading="lazy" decoding="async"></figure>
   </section>
   <section class="assist">
-    <h2>Work on the graph with your assistant</h2>
-    <p>Petal has an MCP server, off until you turn it on. Claude Code and other MCP clients can then read the schema, run queries, see your scene, and add results to it and to your notebook.</p>
+    <h2>Work on the graph with your AI assistant</h2>
+    <p>Petal includes a built-in MCP server, off by default. Once enabled, Claude Code and other MCP clients can inspect the schema, run queries, read your scene, and add results to the scene or notebook.</p>
     <div class="cmd">
       <pre tabindex="0"><code>claude mcp add --transport http petal http://127.0.0.1:7470/mcp --header "Authorization: Bearer &lt;token&gt;"</code></pre>
       <button class="copy" type="button" data-copy data-copied="Copied" aria-live="polite">Copy</button>
@@ -129,25 +129,25 @@
     <p>Petal shows this command with your token filled in.</p>
   </section>
   <section id="download">
-    <h2>Download Petal 0.3.0</h2>
+    <h2>Download Petal v0.3.0</h2>
     <dl class="downloads">
       <div><dt>macOS</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-arm64.dmg" data-os="macos" data-note="Version 0.3.0 for Macs with Apple silicon.">Apple silicon</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-arm64.dmg" data-os="macos" data-note="v0.3.0 for macOS (Apple silicon).">Apple silicon</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-x86_64.dmg">Intel</a></dd></div>
       <div><dt>Windows</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-x86_64-setup.exe" data-os="windows" data-note="Version 0.3.0 for Windows x86-64.">x86-64 installer</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-x86_64-setup.exe" data-os="windows" data-note="v0.3.0 for Windows (x86-64).">x86-64 installer</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-arm64-setup.exe">ARM64 installer</a></dd></div>
       <div><dt>Linux</dt>
-        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_amd64.deb" data-os="linux" data-note="Version 0.3.0 for Ubuntu 24.04 and Debian, x86-64.">x86-64 .deb</a></dd>
+        <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_amd64.deb" data-os="linux" data-note="v0.3.0 for Ubuntu 24.04 and Debian (x86-64).">x86-64 .deb</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_arm64.deb">ARM64 .deb</a></dd></div>
     </dl>
-    <p class="note">The macOS app isn't notarized by Apple. If macOS blocks it the first time, allow it in System Settings, under Privacy &amp; Security.</p>
-    <p class="note">The Linux packages are built for Ubuntu 24.04. Portable archives and checksums are on the <a href="https://github.com/NativeShellCloud/petal/releases/tag/v0.3.0">release page</a>.</p>
+    <p class="note">The macOS build is not notarized by Apple. If macOS blocks it on first launch, allow it in System Settings under Privacy &amp; Security.</p>
+    <p class="note">Linux packages are built for Ubuntu 24.04. Portable archives and checksums are on the <a href="https://github.com/NativeShellCloud/petal/releases/tag/v0.3.0">release page</a>.</p>
   </section>
 </main>
 <footer>
-  <p>The screenshots show the development version of Petal on its demo graph.</p>
-  <p>Database names and marks belong to their owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
+  <p>Screenshots show a development build of Petal running on its demo graph.</p>
+  <p>Database names and logos belong to their respective owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
 </footer>
 <script src="site.js?v=2" defer></script>
 </body>

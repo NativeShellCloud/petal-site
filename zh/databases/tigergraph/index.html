@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal 连接 TigerGraph：桌面图探索工具</title>
-<meta name="description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本和 TigerGraph Cloud。">
+<title>用 Petal 探索 TigerGraph — 桌面图探索工具</title>
+<meta name="description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本与 TigerGraph Cloud。">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/zh/databases/tigergraph/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/tigergraph/">
@@ -15,18 +15,18 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="Petal 连接 TigerGraph：桌面图探索工具">
-<meta property="og:description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本和 TigerGraph Cloud。">
+<meta property="og:title" content="用 Petal 探索 TigerGraph — 桌面图探索工具">
+<meta property="og:description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本与 TigerGraph Cloud。">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
+<meta property="og:image:alt" content="Petal 桌面图数据库 IDE 的演示图界面">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/zh/databases/tigergraph/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal 连接 TigerGraph：桌面图探索工具">
-<meta name="twitter:description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本和 TigerGraph Cloud。">
+<meta name="twitter:title" content="用 Petal 探索 TigerGraph — 桌面图探索工具">
+<meta name="twitter:description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本与 TigerGraph Cloud。">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
-<meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 演示图界面">
+<meta name="twitter:image:alt" content="Petal 桌面图数据库 IDE 的演示图界面">
 <link rel="icon" href="../../../favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="../../../assets/petal.png">
 <link rel="preload" href="../../../assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,44 +69,44 @@
     <a href="../../../databases/tigergraph/" lang="en" hreflang="en">English</a>
   </nav>
   <div class="title"><img src="../../../assets/logos/tigergraph.png" width="64" height="64" alt=""><h1>用 Petal 探索 TigerGraph</h1></div>
-  <p>按顶点和边的类型浏览图，双击展开一个顶点，在笔记本里运行 openCypher 或解释执行的 GSQL。</p>
+  <p>按顶点和边类型浏览图，双击展开顶点，在笔记本中运行 openCypher 或解释执行的 GSQL。</p>
 </header>
 <main id="main" tabindex="-1">
   <section class="reads">
     <h2>准备工作</h2>
     <ul>
-      <li>TigerGraph 3.9 或更高版本，或 TigerGraph Cloud。Petal 在 TigerGraph Community 4.2.5 上测试过。</li>
-      <li>对目标图有读权限的用户。</li>
+      <li>TigerGraph 3.9 及以上版本，或 TigerGraph Cloud。Petal 已在 TigerGraph Community 4.2.5 上测试。</li>
+      <li>对目标图拥有读权限的用户账号。</li>
     </ul>
   </section>
   <section class="reads">
     <div>
       <h2>连接</h2>
-      <p>点右上角的数据库按钮打开连接管理器，选择 TigerGraph，填写以下字段。<b>Test</b> 可以先测试连接，不影响当前打开的图。</p>
+      <p>点击右上角的数据库按钮打开连接管理器，选择 TigerGraph 并填写以下字段。点击 <b>Test</b> 可在不离开当前图的情况下验证连接。</p>
     </div>
     <dl>
-      <div><dt>Address</dt><dd><code>http://host:14240</code>；TigerGraph Cloud 填 <code>https://…i.tgcloud.io</code> 地址。</dd></div>
-      <div><dt>用户和密码</dt><dd>你的 TigerGraph 登录信息。如果 REST++ 需要 token，Petal 会用同一用户申请。密码只在 Petal 运行期间保留。</dd></div>
-      <div><dt>Graph</dt><dd>要探索的图。填错时，错误信息会列出现有的图。</dd></div>
+      <div><dt>Address</dt><dd><code>http://host:14240</code>，TigerGraph Cloud 则填写 <code>https://…i.tgcloud.io</code> 地址。</dd></div>
+      <div><dt>用户和密码</dt><dd>TigerGraph 登录凭证。如果 REST++ 需要 token，Petal 会使用该账号自动申请。密码仅在 Petal 运行期间保留。</dd></div>
+      <div><dt>Graph</dt><dd>要探索的图名。填错时，错误信息会列出所有可用的图。</dd></div>
     </dl>
-    <figure><img src="../../../assets/shots/connect-tigergraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal 的 TigerGraph 连接表单，包含地址、用户、图名和密码"></figure>
+    <figure><img src="../../../assets/shots/connect-tigergraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal 的 TigerGraph 连接表单，包含 Address、用户、Graph 和密码字段"></figure>
   </section>
   <section class="reads">
-    <h2>常见情况</h2>
+    <h2>注意事项</h2>
     <dl>
-      <div><dt>运行 GSQL</dt><dd>笔记本里的查询是 openCypher，以解释方式执行。查询以 <code>INTERPRET</code> 开头时，Petal 会原样运行。</dd></div>
-      <div><dt>在模式中搜索字词</dt><dd>在字词前写上顶点类型，如 <code>Person Ada WORKS_AT Company</code>，Petal 才知道要搜索哪些属性。</dd></div>
-      <div><dt>边特别多的顶点</dt><dd>每个顶点最多读取 2,000 条边，每次会话只读一次。反向边类型不会单独列出。</dd></div>
+      <div><dt>运行 GSQL</dt><dd>笔记本默认将查询作为 openCypher 解释执行。若查询以 <code>INTERPRET</code> 开头，Petal 会直接按 GSQL 原样运行。</dd></div>
+      <div><dt>在模式中搜索关键词</dt><dd>在关键词前加上顶点类型，例如 <code>Person Ada WORKS_AT Company</code>，以便 Petal 确定要搜索哪些属性。</dd></div>
+      <div><dt>边数量很多的顶点</dt><dd>每个顶点每次会话最多读取 2,000 条边（只读取一次）。反向边类型不会单独列出。</dd></div>
     </dl>
   </section>
   <section class="next">
     <a class="button" href="../../../zh/#download">下载 Petal</a>
     <a href="../../../zh/databases/">全部数据库</a>
-    <a href="https://github.com/NativeShellCloud/petal#tigergraph">使用说明中的完整介绍（英文）</a>
+    <a href="https://github.com/NativeShellCloud/petal#tigergraph">查看完整说明（英文）</a>
   </section>
 </main>
 <footer>
-  <p>各数据库的名称和标志归其所有者所有。属于 <a href="https://nativeshell.cloud/">Native Shell Cloud</a>。</p>
+  <p>各数据库名称与标志归各自所有者所有。<a href="https://nativeshell.cloud/">Native Shell Cloud</a> 旗下项目。</p>
 </footer>
 </body>
 </html>

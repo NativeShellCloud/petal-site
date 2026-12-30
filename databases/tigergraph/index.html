@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal for TigerGraph, a desktop graph explorer</title>
-<meta name="description" content="Explore a TigerGraph graph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Works with TigerGraph 3.9 or later and TigerGraph Cloud.">
+<title>Petal for TigerGraph — Desktop Graph Explorer</title>
+<meta name="description" content="Explore TigerGraph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Supports TigerGraph 3.9 or later and TigerGraph Cloud.">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/databases/tigergraph/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/tigergraph/">
@@ -15,16 +15,16 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="Petal for TigerGraph, a desktop graph explorer">
-<meta property="og:description" content="Explore a TigerGraph graph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Works with TigerGraph 3.9 or later and TigerGraph Cloud.">
+<meta property="og:title" content="Petal for TigerGraph — Desktop Graph Explorer">
+<meta property="og:description" content="Explore TigerGraph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Supports TigerGraph 3.9 or later and TigerGraph Cloud.">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/databases/tigergraph/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal for TigerGraph, a desktop graph explorer">
-<meta name="twitter:description" content="Explore a TigerGraph graph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Works with TigerGraph 3.9 or later and TigerGraph Cloud.">
+<meta name="twitter:title" content="Petal for TigerGraph — Desktop Graph Explorer">
+<meta name="twitter:description" content="Explore TigerGraph from your desktop: search with phrases, expand vertices, and run openCypher or GSQL. Supports TigerGraph 3.9 or later and TigerGraph Cloud.">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64">
@@ -75,28 +75,28 @@
   <section class="reads">
     <h2>What you need</h2>
     <ul>
-      <li>TigerGraph 3.9 or later, or TigerGraph Cloud. Petal was tested on TigerGraph Community 4.2.5.</li>
-      <li>A user with read access to the graph.</li>
+      <li>TigerGraph 3.9 or later, or TigerGraph Cloud. Tested on TigerGraph Community 4.2.5.</li>
+      <li>A user account with read access to the graph.</li>
     </ul>
   </section>
   <section class="reads">
     <div>
       <h2>Connect</h2>
-      <p>Open the connection manager with the database button at the top right, choose TigerGraph and fill in these fields. <b>Test</b> checks them without leaving the graph you have open.</p>
+      <p>Open the connection manager from the database button in the top right, choose TigerGraph, and fill in the fields below. <b>Test</b> validates the connection without leaving your current graph.</p>
     </div>
     <dl>
-      <div><dt>Address</dt><dd><code>http://host:14240</code>, or your <code>https://…i.tgcloud.io</code> address on TigerGraph Cloud.</dd></div>
-      <div><dt>User and password</dt><dd>Your TigerGraph sign-in. If REST++ asks for a token, Petal requests one with the same user. It keeps the password only while it runs.</dd></div>
-      <div><dt>Graph</dt><dd>The graph to explore. If you get it wrong, the error lists the graphs that exist.</dd></div>
+      <div><dt>Address</dt><dd><code>http://host:14240</code>, or your <code>https://…i.tgcloud.io</code> URL on TigerGraph Cloud.</dd></div>
+      <div><dt>User and password</dt><dd>Your TigerGraph credentials. If REST++ requires a token, Petal requests one using this account. Petal holds the password only while the app is running.</dd></div>
+      <div><dt>Graph</dt><dd>The graph to explore. If misspelled, the error message lists available graphs.</dd></div>
     </dl>
-    <figure><img src="../../assets/shots/connect-tigergraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal's TigerGraph connection form, with fields for the address, user, graph and password"></figure>
+    <figure><img src="../../assets/shots/connect-tigergraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal's TigerGraph connection form with fields for address, user, graph, and password"></figure>
   </section>
   <section class="reads">
     <h2>Good to know</h2>
     <dl>
-      <div><dt>Running GSQL</dt><dd>Notebook queries are openCypher, run as interpreted queries. Start a query with <code>INTERPRET</code> and Petal runs it as written.</dd></div>
-      <div><dt>Searching for a word in a pattern</dt><dd>Put a vertex type before the word, as in <code>Person Ada WORKS_AT Company</code>, so that Petal knows which attributes to search.</dd></div>
-      <div><dt>Vertices with very many edges</dt><dd>Petal reads up to 2,000 edges of a vertex, once a session. Reverse edge types aren't listed as types of their own.</dd></div>
+      <div><dt>Running GSQL</dt><dd>Notebook queries default to openCypher, executed as interpreted queries. Start a query with <code>INTERPRET</code> to run GSQL as written.</dd></div>
+      <div><dt>Searching for a word in a pattern</dt><dd>Prefix the word with a vertex type, such as <code>Person Ada WORKS_AT Company</code>, so Petal knows which attributes to search.</dd></div>
+      <div><dt>Vertices with many edges</dt><dd>Petal reads up to 2,000 edges per vertex, once per session. Reverse edge types are not listed separately.</dd></div>
     </dl>
   </section>
   <section class="next">
@@ -106,7 +106,7 @@
   </section>
 </main>
 <footer>
-  <p>Database names and marks belong to their owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
+  <p>Database names and logos belong to their respective owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
 </footer>
 </body>
 </html>

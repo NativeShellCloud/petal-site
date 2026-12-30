@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal for NebulaGraph, a desktop graph explorer</title>
-<meta name="description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<title>Petal for NebulaGraph — Desktop Graph Explorer</title>
+<meta name="description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices, and run nGQL. Works with NebulaGraph 3.5 or later.">
 <meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
 <link rel="alternate" hreflang="en" href="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
@@ -15,16 +15,16 @@
 <meta property="og:site_name" content="Petal">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:title" content="Petal for NebulaGraph, a desktop graph explorer">
-<meta property="og:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<meta property="og:title" content="Petal for NebulaGraph — Desktop Graph Explorer">
+<meta property="og:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices, and run nGQL. Works with NebulaGraph 3.5 or later.">
 <meta property="og:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <meta property="og:url" content="https://nativeshellcloud.github.io/petal-site/databases/nebulagraph/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Petal for NebulaGraph, a desktop graph explorer">
-<meta name="twitter:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<meta name="twitter:title" content="Petal for NebulaGraph — Desktop Graph Explorer">
+<meta name="twitter:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices, and run nGQL. Works with NebulaGraph 3.5 or later.">
 <meta name="twitter:image" content="https://nativeshellcloud.github.io/petal-site/assets/shots/og.png">
 <meta name="twitter:image:alt" content="Petal desktop graph database IDE displaying a demo graph">
 <link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64">
@@ -76,28 +76,28 @@
     <h2>What you need</h2>
     <ul>
       <li>NebulaGraph 3.5 or later.</li>
-      <li><a href="https://github.com/vesoft-inc/nebula-http-gateway">nebula-http-gateway</a>, running next to graphd. graphd speaks a binary protocol, so Petal talks to it through this HTTP gateway.</li>
+      <li><a href="https://github.com/vesoft-inc/nebula-http-gateway">nebula-http-gateway</a> running alongside graphd. Because graphd uses a binary protocol, Petal connects through this HTTP gateway.</li>
     </ul>
   </section>
   <section class="reads">
     <div>
       <h2>Connect</h2>
-      <p>Open the connection manager with the database button at the top right, choose NebulaGraph and fill in these fields. <b>Test</b> checks them without leaving the graph you have open.</p>
+      <p>Open the connection manager from the database button in the top right, choose NebulaGraph, and fill in the fields below. <b>Test</b> validates the connection without leaving your current graph.</p>
     </div>
     <dl>
-      <div><dt>Gateway</dt><dd>Where the gateway listens, such as <code>http://localhost:8080</code>.</dd></div>
-      <div><dt>graphd</dt><dd>graphd's address as the gateway reaches it, such as <code>graphd:9669</code>. This is often not the address you would use yourself.</dd></div>
-      <div><dt>Space</dt><dd>The graph space to explore. If you leave it empty or get it wrong, the error lists the spaces that exist.</dd></div>
-      <div><dt>User and password</dt><dd>A NebulaGraph user. Petal keeps the password only while it runs.</dd></div>
+      <div><dt>Gateway</dt><dd>Address where the gateway listens, such as <code>http://localhost:8080</code>.</dd></div>
+      <div><dt>graphd</dt><dd>Address of graphd as seen from the gateway, such as <code>graphd:9669</code>. This often differs from the address you connect to directly.</dd></div>
+      <div><dt>Space</dt><dd>The graph space to explore. If left empty or misspelled, the error message lists available spaces.</dd></div>
+      <div><dt>User and password</dt><dd>A NebulaGraph user. Petal holds the password only while the app is running.</dd></div>
     </dl>
-    <figure><img src="../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal's NebulaGraph connection form, with fields for the gateway, graphd, space, user and password"></figure>
+    <figure><img src="../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" loading="lazy" decoding="async" alt="Petal's NebulaGraph connection form with fields for gateway, graphd, space, user, and password"></figure>
   </section>
   <section class="reads">
     <h2>Good to know</h2>
     <dl>
-      <div><dt>Tag counts are missing</dt><dd>Counts come from the space's last statistics job. Run <code>SUBMIT JOB STATS</code> to fill them in.</dd></div>
-      <div><dt>A query shows a table but no graph</dt><dd>The gateway reports vertices and edges only as columns of their own. Return them that way, as in <code>RETURN v, e, v2</code>, not inside a path or a list.</dd></div>
-      <div><dt>An edge pattern isn't in the schema</dt><dd>NebulaGraph doesn't record which tags an edge type joins, so Petal samples 25 edges of each type. A rare pairing can be missed.</dd></div>
+      <div><dt>Tag counts are missing</dt><dd>Counts come from the space's last statistics job. Run <code>SUBMIT JOB STATS</code> to update them.</dd></div>
+      <div><dt>A query shows a table but no graph</dt><dd>The gateway returns vertices and edges only when projected as top-level columns. Write <code>RETURN v, e, v2</code> rather than wrapping them in a path or list.</dd></div>
+      <div><dt>An edge pattern is missing from the schema</dt><dd>NebulaGraph does not record which tags an edge type connects, so Petal samples 25 edges per type. Infrequent tag pairings may be omitted.</dd></div>
     </dl>
   </section>
   <section class="next">
@@ -107,7 +107,7 @@
   </section>
 </main>
 <footer>
-  <p>Database names and marks belong to their owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
+  <p>Database names and logos belong to their respective owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
 </footer>
 </body>
 </html>

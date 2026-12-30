@@ -30,7 +30,7 @@
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/petal.png">
 <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,10 +69,14 @@
   </nav>
   <div class="opening">
     <div>
+      <a class="ver-pill" href="https://github.com/NativeShellCloud/petal/releases/tag/v0.3.0">v0.3.0</a>
       <h1>Explore your graph, one connection at a time</h1>
       <p>Petal is a desktop IDE for graph databases. Search with a phrase, expand neighbors with a double-click, and write queries when you need them.</p>
       <div class="get">
-        <a class="button" href="#download" data-download="Download for {os}">Download Petal</a>
+        <div class="actions">
+          <a class="button" href="#download" data-download="Download for {os}">Download Petal</a>
+          <a class="button-quiet" href="databases/">Supported databases</a>
+        </div>
         <small data-download-note>v0.3.0 for macOS, Windows, and Linux.</small>
       </div>
     </div>
@@ -91,10 +95,11 @@
       <li><a href="https://github.com/NativeShellCloud/petal#puppygraph"><img src="assets/logos/puppygraph.svg" width="26" height="26" loading="lazy" decoding="async" alt="">PuppyGraph</a></li>
       <li><a href="https://github.com/NativeShellCloud/petal#gremlin-servers"><img src="assets/logos/gremlin.png" width="26" height="26" loading="lazy" decoding="async" alt="">Gremlin servers</a></li>
       <li><a href="databases/hawdb/"><img src="assets/logos/hawdb.svg" width="26" height="26" loading="lazy" decoding="async" alt="">HawDB</a></li>
+      <li><a href="https://github.com/NativeShellCloud/petal#sparql"><img src="assets/logos/sparql.svg" width="26" height="26" loading="lazy" decoding="async" alt="">SPARQL endpoints</a></li>
     </ul>
-    <p>Petal v0.3.0 connects to all of these, plus SPARQL endpoints, ArcadeDB, FalkorDB, and Amazon Neptune Analytics. HawDB runs locally with no server to set up. Petal never saves your passwords.</p>
+    <p>Petal v0.3.0 connects to all of these, plus ArcadeDB, FalkorDB, and Amazon Neptune Analytics. HawDB runs locally with no server to set up. Petal never saves your passwords.</p>
   </section>
-  <section>
+  <section class="band">
     <h2>Search without writing a query</h2>
     <p>As you type, Petal suggests interpretations of your phrase from your database's labels and relationship types. It uses no language model, and the same phrases work across every database.</p>
     <dl class="phrases">
@@ -119,7 +124,7 @@
     </div>
     <figure><img src="assets/shots/schema.webp" width="2640" height="1680" alt="Schema workspace displaying labels as a graph of their relationships" loading="lazy" decoding="async"></figure>
   </section>
-  <section class="assist">
+  <section class="assist band">
     <h2>Work on the graph with your AI assistant</h2>
     <p>Petal includes a built-in MCP server, off by default. Once enabled, Claude Code and other MCP clients can inspect the schema, run queries, read your scene, and add results to the scene or notebook.</p>
     <div class="cmd">
@@ -131,13 +136,13 @@
   <section id="download">
     <h2>Download Petal v0.3.0</h2>
     <dl class="downloads">
-      <div><dt>macOS</dt>
+      <div data-os-card="macos"><dt><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>macOS</dt>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-arm64.dmg" data-os="macos" data-note="v0.3.0 for macOS (Apple silicon).">Apple silicon</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-macos-x86_64.dmg">Intel</a></dd></div>
-      <div><dt>Windows</dt>
+      <div data-os-card="windows"><dt><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.5v8.5H3V3zm9.5 0H21v8.5h-8.5V3zM3 12.5h8.5V21H3v-8.5zm9.5 0H21V21h-8.5v-8.5z"/></svg>Windows</dt>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-x86_64-setup.exe" data-os="windows" data-note="v0.3.0 for Windows (x86-64).">x86-64 installer</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/Petal-0.3.0-windows-arm64-setup.exe">ARM64 installer</a></dd></div>
-      <div><dt>Linux</dt>
+      <div data-os-card="linux"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>Linux</dt>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_amd64.deb" data-os="linux" data-note="v0.3.0 for Ubuntu 24.04 and Debian (x86-64).">x86-64 .deb</a></dd>
         <dd><a href="https://github.com/NativeShellCloud/petal/releases/download/v0.3.0/petal_0.3.0_arm64.deb">ARM64 .deb</a></dd></div>
     </dl>
@@ -149,6 +154,6 @@
   <p>Screenshots show a development build of Petal running on its demo graph.</p>
   <p>Database names and logos belong to their respective owners. Part of <a href="https://nativeshell.cloud/">Native Shell Cloud</a>.</p>
 </footer>
-<script src="site.js?v=2" defer></script>
+<script src="site.js?v=3" defer></script>
 </body>
 </html>
